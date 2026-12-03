@@ -1,0 +1,21 @@
+# jmj.be -> https://www.jmj.be (une seule adresse pour tout le monde)
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^jmj\.be$ [NC]
+RewriteRule ^ https://www.jmj.be%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\.jmj\.be$ [NC]
+RewriteCond %{SERVER_PORT} 80
+RewriteRule ^ https://www.jmj.be%{REQUEST_URI} [L,R=301]
+
+DirectoryIndex index.html
+AddType image/webp .webp
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# Anciennes pages (site de Lisbonne 2023 et autres) : renvoi définitif vers l'accueil
+RewriteRule ^_lisbonne-2023(/.*)?$ https://www.jmj.be/ [L,R=301]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^.+$ https://www.jmj.be/ [L,R=301]
