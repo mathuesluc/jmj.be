@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.jmj.be/sitemap.xml
+Sitemap: https://jmj.be/sitemap.xml

@@ -12,7 +12,7 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).parent
-SITE = "https://www.jmj.be"
+SITE = "https://jmj.be"
 
 PAGES = [
     # dossier, data-page, titre, description
