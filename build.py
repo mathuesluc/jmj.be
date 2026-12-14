@@ -18,7 +18,7 @@ PAGES = [
     # dossier, data-page, titre, description
     ("seoul", "seoul",
      "JMJ 2027 à Séoul avec la délégation belge · JMJ Belgique",
-     "Pars aux JMJ de Séoul avec Church4You : départ le 26 juillet 2027, retour le 9 août, "
+     "Pars aux JMJ de Séoul avec Church4You : départ le 26 juillet 2027, retour le 10 août, "
      "pour les 18-35 ans. Programme, routes en Corée, prix (2 850 €) et inscription."),
     ("beauraing", "belgique",
      "JMJ 2027 en Belgique, à Beauraing · JMJ Belgique",
